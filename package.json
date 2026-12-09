@@ -1,0 +1,8 @@
+{
+  "name": "second-spin-local-marketplace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
